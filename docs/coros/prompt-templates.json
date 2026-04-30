@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "2026-04-30.1",
+  "updatedAt": "2026-04-30T00:00:00Z",
+  "templates": [
+    {
+      "id": "qa-bug-intake",
+      "title": "测试 Bug 信息补全",
+      "category": "测试",
+      "description": "把测试反馈整理成研发可直接定位的标准 Bug 包。",
+      "tags": ["Bug", "测试", "定位"],
+      "body": "请把下面的测试反馈补全为可研发定位的 Bug 包，包含：标题、环境、版本、复现步骤、期望结果、实际结果、附件线索、影响范围、优先级建议、仍需补充的信息。",
+      "minAppVersion": null,
+      "deprecated": false
+    },
+    {
+      "id": "qa-regression-checklist",
+      "title": "回归检查清单",
+      "category": "测试",
+      "description": "从改动和关联问题反推回归范围，方便测试团队复用。",
+      "tags": ["测试", "回归", "Checklist"],
+      "body": "请基于本次变更和关联 Bug，生成回归检查清单。按核心路径、边界条件、兼容性、数据一致性、日志/埋点、风险兜底分组，并标出必须验证和建议验证。",
+      "minAppVersion": null,
+      "deprecated": false
+    },
+    {
+      "id": "dev-focused-fix",
+      "title": "聚焦修复",
+      "category": "开发",
+      "description": "适合明确 Bug 或小范围缺陷，强调最小可行修复。",
+      "tags": ["开发", "Bug", "修复"],
+      "body": "请先复现/定位问题，再做最小可行修复。完成后说明修改点、验证方式、影响范围和剩余风险。不要做无关重构。",
+      "minAppVersion": null,
+      "deprecated": false
+    },
+    {
+      "id": "dev-code-review",
+      "title": "代码审查",
+      "category": "开发",
+      "description": "让 Codex 以审查者视角先找风险，再给出修改建议。",
+      "tags": ["开发", "审查", "Review"],
+      "body": "请以代码审查视角检查这次改动，优先找行为回归、数据流风险、边界条件、并发/异步问题、缺失测试和可维护性问题。按严重级别输出。",
+      "minAppVersion": null,
+      "deprecated": false
+    },
+    {
+      "id": "dev-implementation",
+      "title": "实现任务",
+      "category": "开发",
+      "description": "适合需求已经清楚、可以直接进入实现和验证的任务。",
+      "tags": ["开发", "实现"],
+      "body": "请按当前任务目标实现代码，保持改动聚焦，补充必要测试，并在最后总结修改文件、验证命令和结果。",
+      "minAppVersion": null,
+      "deprecated": false
+    },
+    {
+      "id": "product-requirement-review",
+      "title": "需求评审",
+      "category": "产品",
+      "description": "帮助产品和研发在开工前发现口径、验收和风险问题。",
+      "tags": ["产品", "需求", "评审"],
+      "body": "请从目标用户、核心流程、验收标准、异常状态、数据口径、研发/测试依赖和上线风险角度审查这份需求，输出必须澄清的问题和建议取舍。",
+      "minAppVersion": null,
+      "deprecated": false
+    }
+  ]
+}
